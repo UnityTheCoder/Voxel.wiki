@@ -77,6 +77,6 @@ class Main()
 <br>
 
 
-## Namespaces
+## Namespace
 
 

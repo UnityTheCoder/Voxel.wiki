@@ -52,3 +52,31 @@ class Main()
 }
 ```
 
+
+<br>
+<br>
+<br>
+
+
+## Class
+
+Classes in voxel are easy too, it's like Python
+
+When running voxel the interpreter will automatically run `Main().Main()`   so make sure to have class and function `Main()` in your code even if you're not going to use them
+
+```
+class Main() 
+{
+   var name = "Unity"
+{
+```
+
+
+<br>
+<br>
+<br>
+
+
+## Namespaces
+
+

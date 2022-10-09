@@ -79,7 +79,7 @@ class Main()
 <br>
 
 
-## Pseudo_Namespace
+## Pseudo Namespace
 
 Voxel namespaces are just like classes but with different identifiers to make code more readable
 

@@ -39,7 +39,7 @@ This makes voxel easier to read
 
 ### Example
 ```voxel
-function add(x: int, y:int) 
+function add(x: int, y:int) is int
 {
     return x+y;
 }
@@ -47,7 +47,7 @@ function add(x: int, y:int)
 ```voxel
 class Main() 
 {
-    function Main(this) 
+    function Main(this)
     {
        printf("Hello World!");
     }
@@ -103,7 +103,7 @@ As i said namespaces are like classes, so
 ```voxel
 namespace custom_namespace 
 {
-   function add(x: int, y: int) 
+   function add(x: int, y: int) is int
    {
       return x+y;
    }
@@ -164,7 +164,7 @@ struct NAME {
 <br>
 <br>
 
-# Importing 
+## Importing 
 
 With voxel you can import Python libs but you can't import python files
 
@@ -181,4 +181,74 @@ include sys
 <br>
 
 
+## Print
 
+Python print has been replace by printf
+
+```voxel
+printf("hello world!");
+```
+
+
+<br>
+<br>
+<br>
+
+## Declaring Variables
+
+Voxel variable declaration is different from Python.
+
+Voxel uses `var` keyword for variables
+
+```voxel
+var name = "Unity"
+```
+
+
+<br>
+<br>
+<br>
+
+## Garbage Collector
+
+Voxel can easly free your vars by using `free` and `freev`
+
+```voxel
+free(ptr);       // free pointer
+freev(name);     // free variable
+```
+
+<br>
+<br>
+<br>
+
+## Comments
+
+Same as C++    [  `//` = single line  ]     [  `*/  */`  = multi line  ]
+
+
+<br>
+<br>
+<br>
+
+## Keywords
+
+Python:   `self`       `True`       `False`        `None`      `elif`
+ Voxel:   `this`       `true`       `false`        `null`      `else if`
+
+<br>
+<br>
+<br>
+
+## Conditions
+
+Pretty like python but with parentheses
+
+```voxel
+if(name=="Unity"):
+   printf("yeee!");
+else if(name=="Daze"):
+   printf("oke!");
+else:
+   return false;
+```

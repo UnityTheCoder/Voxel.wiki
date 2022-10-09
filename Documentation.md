@@ -235,7 +235,7 @@ Same as C++    [  `//` = single line  ]     [  `*/  */`  = multi line  ]
 
 Python:   `self`       `True`       `False`        `None`      `elif`
 
- Voxel:   `this`       `true`       `false`        `null`      `else if`
+ .Voxel:   `this`       `true`       `false`        `null`      `else if`
 
 <br>
 <br>

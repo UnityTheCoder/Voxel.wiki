@@ -117,3 +117,34 @@ namespace custom_namespace
 <br>
 
 
+## Pointers
+
+you're probably wondering "how did he put pointers in python" well I didn't, i used an existing python library called pointers.py by ZeroIntensity.
+
+By the way, using pointers in Voxel is just like using them in C++ but you need to add an underscore before the Macro
+
+```voxel
+var name = "Unity";                           // declare var
+var name_pointer = _&name;                    // declare pointer
+var retrieved_name = _*name_pointer;          // retrieve var from pointer
+var ptr = malloc(retrieved_name);             // malloc the name
+```
+
+
+<br>
+<br>
+
+
+### Some cool stuff
+
+Thanks to pointers.py you can use other C++ functionalities
+
+```voxel
+var ptr = malloc(5);       // Malloc int
+strcpy(ptr, "hi");         // Copy var 
+```
+
+
+<br>
+<br>
+<br>

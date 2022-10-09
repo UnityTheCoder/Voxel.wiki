@@ -11,7 +11,7 @@
 Functions in Voxel are pretty easy, but just remember few things:
 - `Main()` **Function** need to be in `Main()` **Class**
 
-     .  .  .  .    _Without a `Main()` Function in the `Main()` Class the interpreter won't work_
+     .  .  .  .    _Without a `Main()` Function in the `Main()` Class, the interpreter won't work_
 
 <br>
 <br>

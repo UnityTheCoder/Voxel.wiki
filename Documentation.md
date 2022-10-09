@@ -11,7 +11,10 @@
 Functions in Voxel are pretty easy, but just remember few things:
 - `Main()` **Function** need to be in `Main()` **Class**
 
-     .  .  .  .    _Without a `Main()` Class and a `Main()` Function in the `Main()` Class the interpreter won't work_
+     .  .  .  .    _Without a `Main()` Function in the `Main()` Class the interpreter won't work_
+
+<br>
+<br>
 
 ### Mods
 
@@ -20,9 +23,22 @@ Voxel Function Decorations are the same as Python but with Voxel you can use the
 The keyword `self` has been changed in `this`
 
 
+<br>
+<br>
+
+### Cons
+
+In voxel the braces `{ }` needs in a newline or the intepreter won't read it
+
+This makes voxel easier to read
+
+<br>
+<br>
+
 ### Example
 ```voxel
-function add(x: int, y:int) {
+function add(x: int, y:int) 
+{
     return x+y;
 }
 ```

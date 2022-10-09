@@ -148,3 +148,37 @@ strcpy(ptr, "hi");         // Copy var
 <br>
 <br>
 <br>
+
+## Structs
+
+Like pointers, structs in python can be used thanks to pointers.py
+
+```voxel
+struct NAME {
+    age: int;
+}
+```
+
+
+<br>
+<br>
+<br>
+
+# Importing 
+
+With voxel you can import Python libs but you can't import python files
+
+The `import` keyword has been replaced with `include`
+
+```voxel
+include os
+include sys
+```
+
+
+<br>
+<br>
+<br>
+
+
+

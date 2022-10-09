@@ -20,7 +20,7 @@ Functions in Voxel are pretty easy, but just remember few things:
 
 Voxel Function Decorations are the same as Python but with Voxel you can use the `static` keyword in front of `function` to make it static
 
-The keyword `self` has been changed in `this`
+The keyword `self` has been changed to `this`
 
 
 <br>

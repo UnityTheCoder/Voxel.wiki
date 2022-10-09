@@ -20,6 +20,8 @@ Functions in Voxel are pretty easy, but just remember few things:
 
 Voxel Function Decorations are the same as Python but with Voxel you can use the `static` keyword in front of `function` to make it static
 
+the static modifier can be used only in Main() class
+
 The keyword `self` has been changed to `this`
 
 
@@ -77,6 +79,41 @@ class Main()
 <br>
 
 
-## Namespace
+## Pseudo_Namespace
+
+Voxel namespaces are just like classes but with different identifiers to make code more readable
+
+
+C++
+```cpp
+custom_namespace::add << 42 << 50
+```
+Voxel
+```voxel
+custom_namespace::add-->42-->50
+```
+
+<br>
+<br>
+
+### Declaring a Namespace
+
+As i said namespaces are like classes, so
+
+```voxel
+namespace custom_namespace 
+{
+   function add(x: int, y: int) 
+   {
+      return x+y;
+   }
+}
+```
+
+
+
+<br>
+<br>
+<br>
 
 

@@ -28,7 +28,7 @@ The keyword `self` has been changed to `this`
 
 ### Cons
 
-In voxel the braces `{ }` needs in a newline or the intepreter won't read it
+In voxel the braces `{ }` needs to be in a empty newline or the intepreter won't read it
 
 This makes voxel easier to read
 

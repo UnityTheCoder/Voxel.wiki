@@ -49,7 +49,7 @@ class Main()
 {
     function Main(this)
     {
-       printf("Hello World!");
+       prints("Hello World!");
     }
 }
 ```
@@ -183,10 +183,13 @@ include sys
 
 ## Print
 
-Python print has been replace by printf
+Python print has been replace by prints
+
+but C printf is avaianble
 
 ```voxel
-printf("hello world!");
+prints("hello world!");
+printf("%s\n", variable);
 ```
 
 
@@ -247,9 +250,9 @@ Pretty like python but with parentheses
 
 ```voxel
 if(name=="Unity"):
-   printf("yeee!");
+   prints("yeee!");
 else if(name=="Daze"):
-   printf("oke!");
+   prints("oke!");
 else:
    return false;
 ```

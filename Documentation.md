@@ -260,6 +260,6 @@ else if(name=="Daze")
 }
 else
 {
-   return false
+   return false;
 }
 ```

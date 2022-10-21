@@ -204,7 +204,8 @@ Voxel variable declaration is different from Python.
 Voxel uses `var` keyword for variables
 
 ```voxel
-var name = "Unity"
+var name = "Unity";
+var number:int = 23;
 ```
 
 
@@ -246,13 +247,19 @@ Python:   `self`       `True`       `False`        `None`      `elif`
 
 ## Conditions
 
-Pretty like python but with parentheses
+Pretty like python but with parentheses and braces
 
 ```voxel
-if(name=="Unity"):
+if(name=="Unity")
+{
    prints("yeee!");
-else if(name=="Daze"):
+}
+else if(name=="Daze")
+{
    prints("oke!");
-else:
-   return false;
+}
+else
+{
+   return false
+}
 ```

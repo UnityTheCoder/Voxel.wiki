@@ -28,27 +28,18 @@ The keyword `self` has been changed to `this`
 <br>
 <br>
 
-### Cons
-
-In voxel the braces `{ }` needs to be in a empty newline or the intepreter won't read it
-
-This makes voxel easier to read
-
 <br>
 <br>
 
 ### Example
 ```voxel
-function add(x: int, y:int) is int
-{
+function add(x: int, y:int) is int {
     return x+y;
 }
 ```
 ```voxel
-class Main() 
-{
-    function Main(this)
-    {
+class Main() {
+    function Main(this) {
        prints("Hello World!");
     }
 }
@@ -67,8 +58,7 @@ Classes in voxel are easy too, it's like Python
 When running voxel the interpreter will automatically run `Main().Main()`   so make sure to have class and function `Main()` in your code even if you're not going to use them
 
 ```
-class Main() 
-{
+class Main() {
    var name = "Unity"
 {
 ```

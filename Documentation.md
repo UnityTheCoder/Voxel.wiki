@@ -168,11 +168,11 @@ struct NAME {
 
 With voxel you can import Python libs but you can't import python files
 
-The `import` keyword has been replaced with `include`
+The `import` keyword has been replaced with `#include`
 
 ```voxel
-include os
-include sys
+#include os
+#include sys
 ```
 
 
